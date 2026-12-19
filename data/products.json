@@ -1,7 +1,7 @@
 {
-  "scannedAt": "2026-12-18T06:47:22.958Z",
-  "totalScanned": 175,
-  "totalPages": 15,
+  "scannedAt": "2026-12-19T06:31:04.067Z",
+  "totalScanned": 180,
+  "totalPages": 16,
   "failedCount": 0,
   "failures": [],
   "products": [
@@ -21,7 +21,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1255",
       "firstSeenAt": "2026-10-08T07:33:03.750Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "760",
@@ -39,7 +39,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=760",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "686",
@@ -57,7 +57,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=686",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1514",
@@ -75,7 +75,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1514",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "470",
@@ -93,7 +93,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=470",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1018",
@@ -111,7 +111,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1018",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "469",
@@ -129,7 +129,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=469",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "945",
@@ -147,13 +147,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=945",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "45",
       "name": "广西红心木瓜",
       "subtitle": "",
-      "price": 5.8,
+      "price": 6,
       "image": "https://img.inongjia.net/b2b/product/NJ0006/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广西南宁市兴宁区,广西南宁市",
@@ -165,13 +165,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=45",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "569",
       "name": "广西小米蕉",
       "subtitle": "原生态小米蕉 特香爆甜",
-      "price": 7.3,
+      "price": 7.6,
       "image": "https://img.inongjia.net/b2b/product/NJ0518/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广西南宁市兴宁区,广西南宁市",
@@ -183,7 +183,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=569",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "63",
@@ -201,7 +201,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=63",
       "firstSeenAt": "2026-09-28T07:03:51.109Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1025",
@@ -219,7 +219,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1025",
       "firstSeenAt": "2026-11-28T08:58:05.414Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "808",
@@ -237,7 +237,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=808",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "570",
@@ -255,7 +255,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=570",
       "firstSeenAt": "2026-08-22T02:29:34.098Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "43",
@@ -273,7 +273,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=43",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "879",
@@ -291,7 +291,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=879",
       "firstSeenAt": "2026-11-25T09:55:51.305Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "60",
@@ -309,7 +309,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=60",
       "firstSeenAt": "2026-10-29T07:15:08.608Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "53",
@@ -327,7 +327,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=53",
       "firstSeenAt": "2026-10-31T07:05:35.924Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1036",
@@ -345,7 +345,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1036",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1718",
@@ -363,7 +363,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1718",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "460",
@@ -381,7 +381,43 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=460",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
+    },
+    {
+      "id": "1915",
+      "name": "马来西亚黑刺冷冻带核榴莲肉",
+      "subtitle": "",
+      "price": 115,
+      "image": "https://img.inongjia.net/b2b/product/NJ06283/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
+      "period": "全年",
+      "origin": "马来西亚",
+      "services": [
+        "一件代发",
+        "落地配",
+        "零担",
+        "整车"
+      ],
+      "url": "https://inongjia.net/Product/Detail?id=1915",
+      "firstSeenAt": "2026-12-19T06:31:04.067Z",
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
+    },
+    {
+      "id": "1914",
+      "name": "马来西亚猫山王冷冻带核榴莲肉",
+      "subtitle": "",
+      "price": 100,
+      "image": "https://img.inongjia.net/b2b/product/NJ06282/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
+      "period": "全年",
+      "origin": "马来西亚",
+      "services": [
+        "一件代发",
+        "落地配",
+        "零担",
+        "整车"
+      ],
+      "url": "https://inongjia.net/Product/Detail?id=1914",
+      "firstSeenAt": "2026-12-19T06:31:04.067Z",
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "789",
@@ -399,7 +435,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=789",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1398",
@@ -417,7 +453,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1398",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "123",
@@ -435,7 +471,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=123",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "878",
@@ -453,7 +489,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=878",
       "firstSeenAt": "2026-09-18T06:02:44.815Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1661",
@@ -471,7 +507,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1661",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1602",
@@ -489,13 +525,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1602",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "681",
       "name": "苹果蕉",
       "subtitle": "苹果蕉",
-      "price": 6.6,
+      "price": 6.7,
       "image": "https://img.inongjia.net/b2b/product/NJ06226/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广西南宁市兴宁区,广西",
@@ -507,7 +543,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=681",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "797",
@@ -525,7 +561,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=797",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1146",
@@ -543,7 +579,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1146",
       "firstSeenAt": "2026-10-28T06:55:33.745Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "866",
@@ -561,7 +597,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=866",
       "firstSeenAt": "2026-11-01T07:40:12.396Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "887",
@@ -579,7 +615,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=887",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "183",
@@ -597,7 +633,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=183",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "67",
@@ -615,7 +651,25 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=67",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
+    },
+    {
+      "id": "1916",
+      "name": "台湾释迦",
+      "subtitle": "",
+      "price": 67,
+      "image": "https://img.inongjia.net/b2b/product/NJ06284/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
+      "period": "全年",
+      "origin": "台湾",
+      "services": [
+        "一件代发",
+        "落地配",
+        "零担",
+        "整车"
+      ],
+      "url": "https://inongjia.net/Product/Detail?id=1916",
+      "firstSeenAt": "2026-12-19T06:31:04.067Z",
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "768",
@@ -633,7 +687,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=768",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1390",
@@ -651,7 +705,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1390",
       "firstSeenAt": "2026-08-16T02:36:11.958Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "497",
@@ -669,7 +723,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=497",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1607",
@@ -687,13 +741,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1607",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1265",
       "name": "西贡蕉",
       "subtitle": "西贡蕉",
-      "price": 11.4,
+      "price": 11.7,
       "image": "https://img.inongjia.net/b2b/product/NJ1187/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广西南宁市",
@@ -705,7 +759,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1265",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1367",
@@ -723,13 +777,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1367",
       "firstSeenAt": "2026-11-04T07:35:22.449Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1238",
       "name": "香水菠萝",
       "subtitle": "",
-      "price": 14.5,
+      "price": 13.5,
       "image": "https://img.inongjia.net/b2b/product/NJ1157/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广东",
@@ -741,25 +795,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1238",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
-    },
-    {
-      "id": "573",
-      "name": "香水柠檬",
-      "subtitle": "不支持京东无界面单",
-      "price": 5,
-      "image": "https://img.inongjia.net/b2b/product/NJ0522/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
-      "period": "全年",
-      "origin": "广西南宁市",
-      "services": [
-        "一件代发",
-        "落地配",
-        "零担",
-        "整车"
-      ],
-      "url": "https://inongjia.net/Product/Detail?id=573",
-      "firstSeenAt": "2026-08-20T02:32:24.333Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1037",
@@ -777,7 +813,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1037",
       "firstSeenAt": "2026-10-06T06:02:08.513Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1135",
@@ -795,13 +831,13 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1135",
       "firstSeenAt": "2026-10-09T07:30:03.655Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "859",
       "name": "一级带杆香蕉【禁止蕉绿】",
       "subtitle": "小米香蕉整串，绿值，能吃能看",
-      "price": 9.7,
+      "price": 10,
       "image": "https://img.inongjia.net/b2b/product/NJ0795/main.jpg?x-oss-process=image/resize,m_fill,h_164,w_180",
       "period": "全年",
       "origin": "广西南宁市西乡塘区",
@@ -813,7 +849,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=859",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "479",
@@ -831,7 +867,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=479",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "1655",
@@ -849,7 +885,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=1655",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     },
     {
       "id": "692",
@@ -867,7 +903,7 @@
       ],
       "url": "https://inongjia.net/Product/Detail?id=692",
       "firstSeenAt": "2026-08-06T02:42:55.954Z",
-      "lastSeenAt": "2026-12-18T06:47:22.958Z"
+      "lastSeenAt": "2026-12-19T06:31:04.067Z"
     }
   ]
 }
